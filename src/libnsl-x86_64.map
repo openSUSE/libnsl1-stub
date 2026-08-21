@@ -10,6 +10,7 @@ GLIBC_2.2.5 {
     yp_next;
     yp_order;
     yp_unbind;
+    yp_update;
     ypbinderr_string;
     yperr_string;
     ypprot_err;
